@@ -25,6 +25,8 @@ Open http://localhost:3000. The store works without GTM. To connect it:
 
 Push this folder to GitHub, import the repository in Vercel, add `NEXT_PUBLIC_GTM_ID` under Environment Variables, and deploy. The value is built into the site, so redeploy after you change it.
 
+If the site shows Vercel's own `404 NOT_FOUND` page, check **Settings > Build and Deployment**: Root Directory must be the folder that contains `package.json`, and Framework Preset must be Next.js. Then redeploy.
+
 ## Where things are
 
 | Path | What it is |

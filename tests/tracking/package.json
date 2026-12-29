@@ -1,0 +1,13 @@
+{
+  "name": "kerbline-tracking-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node run.mjs" },
+  "dependencies": {
+    "@amplitude/analytics-browser": "2.41.0",
+    "@amplitude/experiment-js-client": "1.25.1",
+    "@amplitude/gtm-snippet": "2.41.0",
+    "data-layer-helper": "0.1.0",
+    "playwright": "^1.56.0"
+  }
+}
